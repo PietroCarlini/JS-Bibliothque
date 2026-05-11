@@ -1,0 +1,98 @@
+📚 Briefing — La bibliothèque de la classe
+🎯 Objectif
+Tu vas créer une application qui gère une collection de livres, calcule des statistiques et permet d'ajouter de nouveaux titres. Tout se passe dans le navigateur, sans rechargement de page.
+📁 Structure des fichiers
+projet-bibliotheque/
+├── index.html
+├── style.css
+└── script.js
+🧱 Ce qui est déjà fourni
+
+Le fichier HTML est complet, tu n'as pas à le modifier
+Le fichier CSS est complet, tu n'as pas à le modifier
+Ton travail = compléter uniquement le fichier script.js
+
+📦 Les données de départ
+Tu disposeras d'un tableau d'objets déjà déclaré :
+jsconst livres = [
+    { titre: "Dune",                  auteur: "Frank Herbert",      note: 18, genre: "Science-fiction" },
+    { titre: "1984",                  auteur: "George Orwell",      note: 15, genre: "Dystopie"         },
+    { titre: "Le Petit Prince",       auteur: "Antoine de Saint-Exupéry", note: 12, genre: "Conte"     },
+    { titre: "Fondation",             auteur: "Isaac Asimov",       note: 17, genre: "Science-fiction" },
+    { titre: "Les Misérables",        auteur: "Victor Hugo",        note: 14, genre: "Roman"            },
+    { titre: "Fahrenheit 451",        auteur: "Ray Bradbury",       note: 16, genre: "Dystopie"         },
+    { titre: "Le Seigneur des Anneaux", auteur: "J.R.R. Tolkien",  note: 19, genre: "Fantasy"          },
+    { titre: "Candide",               auteur: "Voltaire",           note: 11, genre: "Conte"            }
+];
+⚠️ Chaque livre est un objet avec quatre propriétés : titre, auteur, note, genre.
+
+
+📋 Ce que tu dois faire — étape par étape
+
+Étape 1 — Sélectionner les éléments DOM
+Récupère tous les éléments dont tu auras besoin avec querySelector.
+💡 Commence toujours par là — c'est la base de tout ce qui suit.
+
+Étape 2 — Créer la fonction render()
+Dès le début, crée une fonction render() qui contiendra tout le code d'affichage. Tu l'appelleras à chaque modification des données.
+💡 Cette fois, on structure bien dès le départ pour éviter les doublons.
+
+Étape 3 — Afficher les livres dans le DOM
+Dans render(), pour chaque livre :
+
+Vide la liste avant de la remplir (innerHTML = "")
+Crée un <li> avec le titre, l'auteur et la note
+Ajoute la classe coup-de-coeur si note ≥ 14, bof sinon
+Injecte le <li> dans .liste-livres
+
+✅ Le Seigneur des Anneaux — J.R.R. Tolkien — 19/20   (fond vert)
+❌ Candide — Voltaire — 11/20                           (fond rouge)
+
+
+Étape 4 — Calculer et afficher les statistiques
+Dans render(), utilise une boucle for pour calculer :
+
+La moyenne des notes → .moyenne avec deux décimales
+La meilleure note → .max
+La note la plus basse → .min
+
+💡 Regroupe moyenne, max et min dans la même boucle — inutile d'en faire trois séparées.
+
+
+Étape 5 — Filtrer les livres au-dessus de la moyenne
+Dans render(), utilise .filter() pour garder uniquement les livres dont la note est supérieure ou égale à la moyenne, puis affiche-les dans .liste-favoris.
+
+
+Étape 6 — Ajouter un livre via le formulaire
+Récupère les valeurs des inputs, crée un nouvel objet livre et ajoute-le au tableau livres avec .push(), puis appelle render().
+💡 Un livre est un objet { titre, auteur, note, genre } — pense à convertir la note en nombre.
+🧠 Notions travaillées
+NotionOù ?Objets {}Données de départ + Étape 6querySelectorÉtape 1render()Toutes les étapesforEach()Étapes 3 et 5.filter()Étape 5forÉtape 4Injection DOMÉtapes 3 et 5push()Étape 6submit + preventDefault()Étape 6
+✅ Résultat attendu
+
+Une liste de tous les livres, colorés selon la note
+Un bloc de statistiques avec moyenne, max et min
+Une liste des livres favoris (note ≥ moyenne)
+Un formulaire pour ajouter un nouveau livre
+
+💬 Conseils
+
+Travaille étape par étape, dans l'ordre
+Mets tout dans render() dès le début — ça t'évitera les doublons
+Utilise console.log() après chaque étape pour vérifier
+
+🎁 Bonus
+
+🔤 Trier par note — affiche les livres du meilleur au moins bon avec .sort()
+🎨 Barre de progression — affiche une barre visuelle proportionnelle à la note
+🏷️ Filtrer par genre — ajoute des boutons pour afficher uniquement les livres d'un genre
+⭐ Mention — ajoute une mention selon la note (Excellent, Très bien, Bien, Passable, Insuffisant)
+
+Bonne chance ! 💪
+
+Due differenze chiave rispetto all'esercizio delle note che ti aiuteranno a scrivere codice più pulito:
+
+Oggetti fin dall'inizio — un solo array invece di due array paralleli
+render() fin dal primo giorno — niente duplicati, niente codice sparso
+
+In bocca al lupo! 🍀

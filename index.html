@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <script defer src="script/script.js"></script>
+    <title>Exo 16 - Biblio</title>
+</head>
+<body>
+    <h1>📚 La bibliothèque</h1>
+
+    <section>
+        <h2>Tous les livres</h2>
+        <ul class="liste-livres"></ul>
+    </section>
+
+    <section>
+        <h2>Statistiques</h2>
+        <p>Note moyenne : <span class="moyenne"></span></p>
+        <p>Meilleure note : <span class="max"></span></p>
+        <p>Note la plus basse : <span class="min"></span></p>
+    </section>
+
+    <section>
+        <h2>Livres au-dessus de la moyenne</h2>
+        <ul class="liste-favoris"></ul>
+    </section>
+
+    <section>
+        <h2>Ajouter un livre</h2>
+        <form action="">
+            <input type="text" class="inputTitre" placeholder="Titre">
+            <input type="text" class="inputAuteur" placeholder="Auteur">
+            <input type="number" class="inputNote" placeholder="Note /20">
+            <input type="text" class="inputGenre" placeholder="Genre">
+            <button>Ajouter</button>
+        </form>
+    </section>
+</body>
+</html>
