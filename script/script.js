@@ -34,7 +34,7 @@ const livres = [
 
 
 function render() {
-    lisLivres.innerHTML = ""; 
+    lisLivres.innerHTML = "";
     myFav.innerHTML = "";
     createElement();
     //const moyenne = stats() è equivalente a dire "esegui tutta la funzione stats(), e quando arrivi al return moyenne, metti quel valore qui".
@@ -61,7 +61,7 @@ function createElement() {
     })
 }
 
-function stats(){
+function stats() {
     //LOOP CREAZIONE MEDIA,MIN e MAX
     let moyenne = 0;
     let min = livres[0].note
@@ -87,13 +87,11 @@ function stats(){
     return moyenne;
 }
 
-function topBook(moyenne){
-
-  //Versione .filter con return
+function topBook(moyenne) {
+    //Versione .filter con return
     // const livresFav = livres.filter(function(fav){
     //     return fav.note >= moyenne
     // })
-
     //versione .filter short di Quentin
     const livresFav = livres.filter((fav) => fav.note >= moyenne)
     //aggiungo i favoriti con li nelle ul
@@ -104,7 +102,7 @@ function topBook(moyenne){
     })
 }
 
-function insert (){
+function insert() {
     myForm.addEventListener('submit', function (e) {
         e.preventDefault();
         let newTitle = inputTitle.value;
